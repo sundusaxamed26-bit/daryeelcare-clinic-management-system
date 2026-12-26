@@ -159,6 +159,6 @@ Appointment dates in the sample data are calculated from the day you import the 
 
 ## GitHub
 
-Repository: GITHUB_REPO_URL
+Repository: https://github.com/sundusaxamed26-bit/daryeelcare-clinic-management-system
 
 The real `includes/config.php` and uploaded patient files are listed in `.gitignore`, so they are never uploaded.
